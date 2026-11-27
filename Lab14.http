@@ -1,0 +1,11 @@
+@Lab14_HostAddress = https://localhost:7088
+
+POST {{Lab14_HostAddress}}/api/Grades/Insert
+Content-Type: application/json
+
+{
+  "name": "Primero",
+  "description": "Primer grado"
+}
+
+###
